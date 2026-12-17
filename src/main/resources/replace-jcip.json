@@ -1,0 +1,16 @@
+{
+    "replace": [
+        {
+            "module": "net.jcip:jcip-annotations",
+            "with": "com.github.stephenc.jcip:jcip-annotations",
+            "reason": "The Apache-licensed JCIP implementation provides the same annotation types; ensure the artifacts conflict resolve",
+            "author": "Danny Thomas",
+            "date": "2026-12-16"
+        }
+    ],
+    "align": [],
+    "substitute": [],
+    "deny": [],
+    "exclude": [],
+    "reject": []
+}
