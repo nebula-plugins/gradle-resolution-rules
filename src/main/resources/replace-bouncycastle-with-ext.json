@@ -1,0 +1,345 @@
+{
+    "replace": [
+        {
+            "module": "org.bouncycastle:bcprov-jdk12",
+            "with": "org.bouncycastle:bcprov-ext-jdk14",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk12",
+            "with": "org.bouncycastle:bcprov-ext-jdk15",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk12",
+            "with": "org.bouncycastle:bcprov-ext-jdk15on",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk12",
+            "with": "org.bouncycastle:bcprov-ext-jdk15to18",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk12",
+            "with": "org.bouncycastle:bcprov-ext-jdk16",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk12",
+            "with": "org.bouncycastle:bcprov-ext-jdk18on",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk14",
+            "with": "org.bouncycastle:bcprov-ext-jdk14",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk14",
+            "with": "org.bouncycastle:bcprov-ext-jdk15",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk14",
+            "with": "org.bouncycastle:bcprov-ext-jdk15on",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk14",
+            "with": "org.bouncycastle:bcprov-ext-jdk15to18",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk14",
+            "with": "org.bouncycastle:bcprov-ext-jdk16",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk14",
+            "with": "org.bouncycastle:bcprov-ext-jdk18on",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15",
+            "with": "org.bouncycastle:bcprov-ext-jdk14",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15",
+            "with": "org.bouncycastle:bcprov-ext-jdk15",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15",
+            "with": "org.bouncycastle:bcprov-ext-jdk15on",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15",
+            "with": "org.bouncycastle:bcprov-ext-jdk15to18",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15",
+            "with": "org.bouncycastle:bcprov-ext-jdk16",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15",
+            "with": "org.bouncycastle:bcprov-ext-jdk18on",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15+",
+            "with": "org.bouncycastle:bcprov-ext-jdk14",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15+",
+            "with": "org.bouncycastle:bcprov-ext-jdk15",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15+",
+            "with": "org.bouncycastle:bcprov-ext-jdk15on",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15+",
+            "with": "org.bouncycastle:bcprov-ext-jdk15to18",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15+",
+            "with": "org.bouncycastle:bcprov-ext-jdk16",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15+",
+            "with": "org.bouncycastle:bcprov-ext-jdk18on",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15on",
+            "with": "org.bouncycastle:bcprov-ext-jdk14",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15on",
+            "with": "org.bouncycastle:bcprov-ext-jdk15",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15on",
+            "with": "org.bouncycastle:bcprov-ext-jdk15on",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15on",
+            "with": "org.bouncycastle:bcprov-ext-jdk15to18",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15on",
+            "with": "org.bouncycastle:bcprov-ext-jdk16",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15on",
+            "with": "org.bouncycastle:bcprov-ext-jdk18on",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15to18",
+            "with": "org.bouncycastle:bcprov-ext-jdk14",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15to18",
+            "with": "org.bouncycastle:bcprov-ext-jdk15",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15to18",
+            "with": "org.bouncycastle:bcprov-ext-jdk15on",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15to18",
+            "with": "org.bouncycastle:bcprov-ext-jdk15to18",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15to18",
+            "with": "org.bouncycastle:bcprov-ext-jdk16",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk15to18",
+            "with": "org.bouncycastle:bcprov-ext-jdk18on",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk16",
+            "with": "org.bouncycastle:bcprov-ext-jdk14",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk16",
+            "with": "org.bouncycastle:bcprov-ext-jdk15",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk16",
+            "with": "org.bouncycastle:bcprov-ext-jdk15on",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk16",
+            "with": "org.bouncycastle:bcprov-ext-jdk15to18",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk16",
+            "with": "org.bouncycastle:bcprov-ext-jdk16",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk16",
+            "with": "org.bouncycastle:bcprov-ext-jdk18on",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk18on",
+            "with": "org.bouncycastle:bcprov-ext-jdk14",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk18on",
+            "with": "org.bouncycastle:bcprov-ext-jdk15",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk18on",
+            "with": "org.bouncycastle:bcprov-ext-jdk15on",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk18on",
+            "with": "org.bouncycastle:bcprov-ext-jdk15to18",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk18on",
+            "with": "org.bouncycastle:bcprov-ext-jdk16",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        },
+        {
+            "module": "org.bouncycastle:bcprov-jdk18on",
+            "with": "org.bouncycastle:bcprov-ext-jdk18on",
+            "reason": "The extended Bouncy Castle provider includes the regular provider",
+            "author": "Danny Thomas",
+            "date": "2026-12-17"
+        }
+    ],
+    "substitute": [],
+    "align": [],
+    "deny": [],
+    "exclude": [],
+    "reject": []
+}
