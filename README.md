@@ -37,6 +37,9 @@ Optional rules can be enabled by adding the name of the rule set to the list of 
 | ------------- |:-------------:|
 | `slf4j-bridge` | Replaces concrete logging implementations with SLF4J bridges |
 | `spring-boot-log4j2` | Excludes concrete logging implementations that conflict with the Spring Boot Log4J starter |
+| `spring-aop` | Resolves duplicate AOP Alliance classes in favor of Spring AOP; requires Spring 4.3 or later |
+
+The `spring-aop` rule replaces `aopalliance:aopalliance` only when `org.springframework:spring-aop` is already present. It does not introduce Spring into applications that use AOP Alliance alone. Spring AOP has bundled the AOP Alliance API since 4.3; earlier releases depend on the standalone artifact and would be broken by this replacement. Because replacement rules cannot restrict the target version, this rule must be enabled explicitly and only with Spring 4.3 or later.
 
 # Contributing Rules
 

@@ -1,0 +1,16 @@
+{
+    "replace": [
+        {
+            "module": "aopalliance:aopalliance",
+            "with": "org.springframework:spring-aop",
+            "reason": "Spring AOP 4.3 and later bundles the AOP Alliance API; retain the superset when both are present (enable only for Spring 4.3 or later)",
+            "author": "Danny Thomas",
+            "date": "2026-12-18"
+        }
+    ],
+    "align": [],
+    "substitute": [],
+    "deny": [],
+    "exclude": [],
+    "reject": []
+}
